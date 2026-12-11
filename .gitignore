@@ -1,0 +1,15 @@
+node_modules/
+city.json
+data.json
+init.csv
+locations.json
+ip.txt
+ip.csv
+ip_tq.csv
+ip_*.txt
+package-lock.json
+proxyip_*.txt
+vless_*.txt
+GeoLite2-ASN.mmdb
+GeoLite2-Country.mmdb
+iptest
